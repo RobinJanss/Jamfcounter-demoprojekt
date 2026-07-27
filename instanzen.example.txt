@@ -1,0 +1,22 @@
+# Jamf School - Instanzen-Liste
+# Kopiere diese Datei zu "instanzen.txt" und trage deine Instanzen ein.
+#
+# Network ID: Jamf School > Devices > Enroll Device(s)
+# API Key:    Jamf School > Organization > Settings > API
+#
+# OPTIONAL - Zentrale Liste aus der Cloud:
+# MASTER_URL=https://your-cloud.example/s/SHARETOKEN
+# MASTER_PASSWORT=share-password
+
+INSTANCE_1_NAME=Example School One
+INSTANCE_1_URL=https://exampleschool1.jamfcloud.com
+INSTANCE_1_NETWORK_ID=00000000
+INSTANCE_1_API_KEY=YOUR_API_KEY_HERE
+
+INSTANCE_2_NAME=Example School Two
+INSTANCE_2_URL=https://exampleschool2.jamfcloud.com
+INSTANCE_2_NETWORK_ID=00000000
+INSTANCE_2_API_KEY=YOUR_API_KEY_HERE
+
+# Neue Instanz: Block kopieren, naechste freie Nummer verwenden.
+# Jede Nummer darf nur einmal vorkommen.
