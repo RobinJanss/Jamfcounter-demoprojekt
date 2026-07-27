@@ -2,7 +2,7 @@
 
 A zero-dependency Python tool that queries the device inventory of **87 independent Jamf School (MDM) instances** in parallel and generates a formatted Excel report with charts – built during my voluntary social year (FSJ Digital) at the KreisMedienzentrum Konstanz, Germany.
 
-![Report overview](docs/screenshot-overview.png)
+![Report overview](screenshot-overview.png)
 
 ## The real-world problem
 
@@ -34,7 +34,7 @@ python3 jamf_counter.py --demo
 
 Demo mode simulates a realistic fleet of 12 schools (plus one failing instance to show the error handling) and writes the full Excel report to `Ergebnisse/`.
 
-![Charts sheet](docs/screenshot-charts.png)
+![Charts sheet](screenshot-charts.png)
 
 ## Real usage
 
